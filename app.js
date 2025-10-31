@@ -122,7 +122,7 @@ function deleteAll() {
 // Delete Single Todo
 function deleteSingleItem(btn) {
   // User se confirm karo
-  var single_del_pop = confirm("Sure you want to delete?");
+  var single_del_pop = confirm("Sure you want to delete this todo?");
 
   if (single_del_pop) {
     // Todo ID nikalo data-id attribute se
@@ -142,7 +142,7 @@ function deleteSingleItem(btn) {
 // Edit Single Todo
 function editSingleItem(btn) {
   // User se naya value input lo
-  var updatedValue = prompt("Enter updated value");
+  var updatedValue = prompt("Enter updated todo");
 
   // Validation: empty ya cancel check karo
   if (updatedValue && updatedValue.trim() !== "") {
